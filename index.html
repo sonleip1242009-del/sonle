@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Trường THCS & THPT Cô Tô</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',sans-serif}
+body{background:linear-gradient(135deg,#ffe4e6,#fce7f3,#f5d0fe);color:#4c0519;min-height:100vh;overflow-x:hidden;position:relative;padding-bottom:40px}
+.sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bubble{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,rgba(244,114,182,.35));animation:rise 14s infinite ease-in}
+.b1{width:70px;height:70px;left:8%;bottom:-80px}.b2{width:45px;height:45px;left:22%;bottom:-60px;animation-delay:2s}
+.b3{width:95px;height:95px;right:10%;bottom:-100px;animation-delay:1s}.b4{width:55px;height:55px;right:26%;bottom:-70px;animation-delay:4s}
+.petal{position:absolute;top:-30px;font-size:18px;animation:fall 11s linear infinite}
+.p1{left:12%}.p2{left:34%;animation-delay:3s}.p3{left:68%;animation-delay:1.5s}.p4{left:88%;animation-delay:5s}
+@keyframes rise{0%{transform:translateY(0);opacity:.7}100%{transform:translateY(-115vh);opacity:0}}
+@keyframes fall{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(110vh) rotate(360deg)}}
+.wrapper{position:relative;z-index:2;max-width:860px;margin:28px auto;padding:0 18px}
+.top-banner{background:linear-gradient(120deg,#ec4899,#f43f5e,#d946ef);color:#fff;border-radius:26px;padding:22px 28px;text-align:center;box-shadow:0 14px 30px rgba(236,72,153,.28);border:3px solid #fff}
+.pill-top{display:inline-block;background:rgba(255,255,255,.25);padding:4px 14px;border-radius:999px;font-size:12px;font-weight:700;margin-bottom:8px}
+.top-banner h1{font-size:24px;font-weight:800}
+.top-banner p{font-size:13.5px;color:#ffe4e6;margin-top:4px}
+.nav-pills{display:flex;justify-content:center;gap:12px;margin:20px 0;flex-wrap:wrap}
+.nav-btn{background:rgba(255,255,255,.9);border:2px solid #f9a8d4;color:#9d174d;padding:10px 22px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;transition:.2s}
+.nav-btn.active{background:linear-gradient(90deg,#ec4899,#f43f5e);color:#fff;border-color:#fff;box-shadow:0 8px 20px rgba(236,72,153,.35)}
+.main-card{background:rgba(255,255,255,.95);border-radius:28px;padding:26px;border:2.5px dashed #f472b6;box-shadow:0 16px 38px rgba(219,39,119,.14)}
+.section-head{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(90deg,#fdf2f8,#fce7f3);padding:14px 20px;border-radius:18px;margin-bottom:20px;border:1.5px solid #fbcfe8}
+.section-head h2{font-size:17px;color:#9d174d;font-weight:800}
+.section-head span{font-size:12px;background:#fff;color:#db2777;padding:4px 12px;border-radius:999px;font-weight:700;border:1px solid #f9a8d4}
+.row-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.row-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}.field label.tit{display:block;font-size:13px;font-weight:700;color:#831843;margin-bottom:6px}
+.inp{width:100%;padding:11px 14px;border-radius:16px;border:2px solid #fbcfe8;background:#fff5f7;font-size:14px;color:#4c0519;outline:none}
+.inp:focus{border-color:#ec4899;background:#fff}
+.radio-group{display:flex;gap:10px}
+.radio-pill{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:10px;border-radius:16px;border:2px solid #fbcfe8;background:#fff5f7;font-size:13.5px;font-weight:700;color:#9d174d;cursor:pointer}
+.chk-pill{display:flex;align-items:center;justify-content:space-between;padding:11px 14px;border-radius:16px;border:2px solid #f9a8d4;background:#fdf2f8;font-size:13.5px;font-weight:700;color:#831843;cursor:pointer}
+.chk-pill input{accent-color:#ec4899;width:16px;height:16px}
+.btn-row{display:flex;justify-content:center;gap:14px;margin-top:22px}
+.btn-cute{background:linear-gradient(90deg,#ec4899,#d946ef);color:#fff;border:none;padding:13px 32px;border-radius:999px;font-size:14.5px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px rgba(217,70,239,.3)}
+.btn-clear{background:#fff;color:#9d174d;border:2px solid #f9a8d4;padding:13px 24px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer}
+.panel{display:none}.panel.active{display:block}
+</style>
+</head>
+<body>
+<div class="sky">
+    <div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div><div class="bubble b4"></div>
+    <div class="petal p1">🌸</div><div class="petal p2">🌷</div><div class="petal p3">✨</div><div class="petal p4">🌸</div>
+</div>
+<div class="wrapper">
+    <div class="top-banner">
+        <div class="pill-top">🎀 CỔNG THÔNG TIN HỌC SINH • NĂM HỌC 2026 - 2027 🎀</div>
+        <h1>TRƯỜNG THCS &amp; THPT CÔ TÔ</h1>
+        <p>Hệ thống đăng ký thi tốt nghiệp &amp; sinh hoạt Câu lạc bộ ngoại khóa trực tuyến</p>
+    </div>
+    <div class="nav-pills">
+        <button class="nav-btn active" onclick="openTab('exam',this)">📝 Đăng ký thi tốt nghiệp</button>
+        <button class="nav-btn" onclick="openTab('sport',this)">⚽ CLB Thể thao</button>
+        <button class="nav-btn" onclick="openTab('art',this)">🎨 CLB Nghệ thuật &amp; Âm nhạc</button>
+    </div>
+    <div class="main-card">
+        <div id="p-exam" class="panel active">
+            <div class="section-head"><h2>✨ Phiếu Đăng Ký Môn Thi Tốt Nghiệp 2026</h2><span>Trực tuyến 24/7</span></div>
+            <form onsubmit="event.preventDefault();alert('🌸 Đã ghi nhận phiếu đăng ký của bạn '+document.getElementById('ten').value+' thành công!')">
+                <div class="row-2">
+                    <div class="field"><label class="tit">👩‍🎓 Họ và tên học sinh</label><input class="inp" type="text" id="ten" placeholder="Nguyễn Thị Bảo Ngọc" required></div><div class="field"><label class="tit">🪪 Số CCCD / Mã định danh</label><input class="inp" type="text" placeholder="0320xxxxxxxx" required></div>
+                </div>
+                <div class="row-2">
+                    <div class="field"><label class="tit">🎂 Ngày tháng năm sinh</label><input class="inp" type="date" required></div>
+                    <div class="field"><label class="tit">💖 Giới tính</label>
+                        <div class="radio-group">
+                            <label class="radio-pill"><input type="radio" name="g" checked> Nữ ♀</label>
+                            <label class="radio-pill"><input type="radio" name="g"> Nam ♂</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="field" style="margin-bottom:16px">
+                    <label class="tit">📚 Môn thi bắt buộc &amp; tự chọn</label>
+                    <div class="row-3" style="margin-bottom:0">
+                        <label class="chk-pill"><span>Toán học 📐</span><input type="checkbox" checked></label>
+                        <label class="chk-pill"><span>Ngữ văn 🌷</span><input type="checkbox" checked></label>
+                        <label class="chk-pill"><span>Ngoại ngữ 🎀</span><input type="checkbox" checked></label>
+                    </div>
+                </div>
+                <div class="row-2">
+                    <div class="field"><label class="tit">🧪 Tổ hợp môn lựa chọn</label><select class="inp"><option>Khoa học tự nhiên (Lý - Hóa - Sinh)</option><option>Khoa học xã hội (Sử - Địa - GDKT&amp;PL)</option></select></div>
+                    <div class="field"><label class="tit">💻 Môn tự chọn bổ sung</label><select class="inp"><option>Tin học ứng dụng</option><option>Công nghệ</option></select></div>
+                </div>
+                <div class="btn-row"><button type="submit" class="btn-cute">💌 GỬI PHIẾU ĐĂNG KÝ</button><button type="reset" class="btn-clear">Nhập lại</button></div>
+            </form>
+        </div>
+        <div id="p-sport" class="panel">
+            <div class="section-head"><h2>⚽ Câu Lạc Bộ Thể Thao Năng Động</h2><span>Đang mở đơn</span></div>
+            <p style="font-size:14.5px;line-height:1.7;color:#831843;margin-bottom:18px">Chào mừng các bạn học sinh yêu thích vận động tham gia các đội tuyển Cầu lông, Bóng chuyền, Bóng đá nữ và Điền kinh của Trường THCS &amp; THPT Cô Tô!</p>
+            <button class="btn-cute" onclick="alert('🎀 Đã gửi yêu cầu tham gia CLB Thể thao!')">🌸 Đăng ký tham gia ngay</button>
+        </div>
+        <div id="p-art" class="panel">
+            <div class="section-head"><h2>🎨 Câu Lạc Bộ Nghệ Thuật &amp; Âm Nhạc</h2><span>Sáng tạo</span></div><p style="font-size:14.5px;line-height:1.7;color:#831843;margin-bottom:18px">Sân chơi dành cho các bạn đam mê ca hát, nhảy hiện đại, vẽ tranh thiết kế và dẫn chương trình sự kiện của trường.</p>
+            <button class="btn-cute" onclick="alert('🎀 Đã gửi yêu cầu tham gia CLB Nghệ thuật!')">🌸 Đăng ký tham gia ngay</button>
+        </div>
+    </div>
+</div>
+<script>
+function openTab(id,btn){
+    document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+    document.getElementById('p-'+id).classList.add('active');
+}
+</script>
+</body>
+</html>
